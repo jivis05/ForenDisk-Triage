@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ForenDisk specific generated data
+/database/*.db
+/evidence/*
+!/evidence/.gitkeep
+/reports/*
+!/reports/.gitkeep
+/recovered/*
+!/recovered/.gitkeep
+/logs/*
+!/logs/.gitkeep
+
+# OS specific
+.DS_Store
+Thumbs.db
